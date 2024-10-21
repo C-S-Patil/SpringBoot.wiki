@@ -9,3 +9,13 @@ I'm selecting JAR here because WAR is generally used for Web applications.
 
 You can refer to this screenshot for the required values:
 ![image](https://github.com/user-attachments/assets/bfc71270-eb29-4ce6-b473-7ae465e5efab)
+
+After generating the zip file, extract and open it with any IDE. I'm using IntelliJ. 
+
+The next step is to set up the Application as below:
+<img width="617" alt="image" src="https://github.com/user-attachments/assets/f51784aa-cfa3-45dd-a9c8-e9919bc50984">
+
+In the Application.java file add syso of Hello World..!!
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/614097ab-4aa4-47e5-a8c6-f885545ef720">
+
+And All Set...!!
