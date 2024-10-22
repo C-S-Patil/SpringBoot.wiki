@@ -1,6 +1,6 @@
 Welcome to the SpringBoot wiki!
-You can create any new SpringBoot project through online tools. For this project, I'm using [Spring Initializr](https://start.spring.io/).
-I'm creating a **maven** project with the **Java** language of **Spring Boot version 3.3.3**.
+You can create any new SpringBoot project through online tools. I'm using [Spring Initializr](https://start.spring.io/) for this project.
+I'm creating a **maven** project with the **Java** language of **Spring Boot version 3.3.3**. (Spring init doesn't have this option, but you can change it in the POM file.)
 Also, we have 2 types of packaging: 
 * JAR (Java Archive)
 * WAR (Web Archive)
